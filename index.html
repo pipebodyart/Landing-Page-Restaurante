@@ -1,0 +1,237 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurante Sabor & Fuego</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Sabor & Fuego</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#inicio" aria-current="page">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menú</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reservas">Reservas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="contenido-principal">
+  <section class="hero" id="inicio" aria-labelledby="titulo-principal">
+    <div class="container">
+      <h1 class="display-4 fw-bold hero-title" id="titulo-principal">Bienvenido a Sabor & Fuego</h1>
+      <p class="lead mb-4">Comida artesanal, ingredientes frescos y una experiencia inolvidable.</p>
+      <a href="#reservas" class="btn btn-warning btn-lg fw-semibold">Reservar mesa</a>
+    </div>
+  </section>
+
+  <section class="py-5" id="menu" aria-labelledby="titulo-menu">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-title" id="titulo-menu">Nuestro Menú</h2>
+        <p class="text-muted">Platos preparados al momento con sabor auténtico.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/ensalada_mediterranea.png" class="card-img-top" alt="Plato de ensalada mediterránea con vegetales frescos">
+            <div class="card-body">
+              <h5 class="card-title">Ensalada Mediterránea</h5>
+              <p class="card-text">Mezcla fresca con aceite de oliva, queso feta y vegetales de temporada.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <span class="fw-bold">$12.990</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/pizza artesanal.png" class="card-img-top" alt="Pizza artesanal horneada con queso derretido y albahaca">
+            <div class="card-body">
+              <h5 class="card-title">Pizza Artesanal</h5>
+              <p class="card-text">Masa fina, salsa casera y mozzarella horneada en piedra.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <span class="fw-bold">$15.990</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/Sonder-Meat.png" class="card-img-top" alt="Hamburguesa gourmet con pan brioche y vegetales">
+            <div class="card-body">
+              <h5 class="card-title">Hamburguesa Gourmet</h5>
+              <p class="card-text">Carne premium, pan brioche y papas rústicas con especias.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <span class="fw-bold">$13.490</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/BOLOÑESA 1200x709.png" class="card-img-top" alt="Pasta a la boloñesa con queso rallado">
+            <div class="card-body">
+              <h5 class="card-title">Pasta Boloñesa</h5>
+              <p class="card-text">Pasta al dente con salsa de tomate casera y carne sazonada.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <span class="fw-bold">$14.250</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/receta-salmon-a-la-plancha.png" class="card-img-top" alt="Salmón a la plancha con vegetales">
+            <div class="card-body">
+              <h5 class="card-title">Salmón a la Plancha</h5>
+              <p class="card-text">Filete de salmón con limón, hierbas frescas y guarnición de vegetales.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <span class="fw-bold">$18.900</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/tacos-mexicanos.jpg" class="card-img-top" alt="Tacos de carne con vegetales y salsa">
+            <div class="card-body">
+              <h5 class="card-title">Tacos Mexicanos</h5>
+              <p class="card-text">Tortillas de maíz rellenas de carne, cebolla, cilantro y salsa picante.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <span class="fw-bold">$11.750</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/risotto hongos.png" class="card-img-top" alt="Risotto cremoso de hongos">
+            <div class="card-body">
+              <h5 class="card-title">Risotto de Hongos</h5>
+              <p class="card-text">Arroz cremoso con mix de hongos salteados y toque de parmesano.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <span class="fw-bold">$16.400</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/images.png" class="card-img-top" alt="Sopa caliente de tomate con pan tostado">
+            <div class="card-body">
+              <h5 class="card-title">Sopa de Tomate</h5>
+              <p class="card-text">Crema de tomate asado servida caliente con pan artesanal tostado.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <span class="fw-bold">$9.800</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/cheeskake frutos rojos.webp" class="card-img-top" alt="Postre de cheesecake con frutos rojos">
+            <div class="card-body">
+              <h5 class="card-title">Cheesecake Frutos Rojos</h5>
+              <p class="card-text">Postre cremoso con base crujiente y cubierta de frutos rojos frescos.</p>
+            </div>
+            <div class="card-footer bg-white border-0">
+              <span class="fw-bold">$8.500</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5" id="reservas" aria-labelledby="titulo-reserva">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-7">
+          <div class="card shadow reserva-card border-0">
+            <div class="card-body p-4 p-md-5">
+              <h2 class="text-center fw-bold mb-4 section-title" id="titulo-reserva">Reserva Tu Mesa</h2>
+
+              <form id="reservaForm">
+                <div class="mb-3">
+                  <label for="nombre" class="form-label">Nombre completo</label>
+                  <input type="text" class="form-control" id="nombre" placeholder="Ej: Ana Torres" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="telefono" class="form-label">Teléfono</label>
+                  <input type="tel" class="form-control" id="telefono" placeholder="Ej: 5551234567" required pattern="[0-9]{7,15}" aria-describedby="ayuda-telefono">
+                  <small id="ayuda-telefono" class="text-muted">Solo números, entre 7 y 15 dígitos.</small>
+                </div>
+
+                <div class="row">
+                  <div class="col-12 col-md-6 mb-3">
+                    <label for="fecha" class="form-label">Fecha</label>
+                    <input type="date" class="form-control" id="fecha" required>
+                  </div>
+                  <div class="col-12 col-md-6 mb-3">
+                    <label for="personas" class="form-label">Personas</label>
+                    <input type="number" class="form-control" id="personas" min="1" max="20" placeholder="Ej: 4" required>
+                  </div>
+                </div>
+
+                <button type="button" class="btn btn-warning w-100 fw-semibold" onclick="enviarReserva()">Confirmar reserva</button>
+              </form>
+
+              <p id="mensajeReserva" class="mt-4 mb-0 text-center fw-semibold" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer id="contacto" class="py-4 text-light">
+    <div class="container text-center">
+      <h5 class="mb-3">Sabor & Fuego</h5>
+      <p class="mb-2">Calle Principal 123, Ciudad Gourmet</p>
+      <div class="d-flex justify-content-center gap-3 mb-3">
+        <a href="#" class="social-icon text-light text-decoration-none" aria-label="Instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
+        <a href="#" class="social-icon text-light text-decoration-none" aria-label="Facebook">
+          <i class="bi bi-facebook"></i>
+        </a>
+        <a href="#" class="social-icon text-light text-decoration-none" aria-label="TikTok">
+          <i class="bi bi-tiktok"></i>
+        </a>
+      </div>
+      <small class="text-white-50">&copy; 2026 Sabor & Fuego. Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,208 @@
+﻿:root {
+  --color-bg: #f7f1e7;
+  --color-surface: #fffaf3;
+  --color-primary: #c65d2e;
+  --color-primary-hover: #a84d24;
+  --color-accent: #f2b544;
+  --color-text: #2e241f;
+  --color-muted: #6d5a50;
+  --color-dark: #2a1f1a;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  scroll-behavior: smooth;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: -3rem;
+  background-color: var(--color-accent);
+  color: var(--color-dark);
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.4rem;
+  text-decoration: none;
+  font-weight: 700;
+  z-index: 1050;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.navbar.bg-dark {
+  background-color: var(--color-dark) !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #fff7ed !important;
+}
+
+.navbar-brand {
+  font-family: "Lobster", cursive;
+  font-size: 2rem;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease, color 0.25s ease, text-shadow 0.25s ease;
+}
+
+.navbar-brand:hover {
+  color: var(--color-accent) !important;
+  transform: translateY(-1px) scale(1.04);
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+.nav-link:hover {
+  color: var(--color-accent) !important;
+}
+
+.hero {
+  min-height: 80vh;
+  background-image: linear-gradient(rgba(42, 31, 26, 0.62), rgba(42, 31, 26, 0.62)), url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  color: #fffaf3;
+  text-align: center;
+}
+
+.hero-title {
+  font-family: "Lobster", cursive;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  letter-spacing: 0.5px;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+  animation: heroIntro 900ms ease-out both;
+}
+
+@keyframes heroIntro {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+    letter-spacing: -0.02em;
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: 0.5px;
+  }
+}
+
+.section-title {
+  font-family: "Georgia", "Times New Roman", serif;
+  letter-spacing: 0.03em;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 12%;
+  bottom: -8px;
+  width: 76%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+  border-radius: 999px;
+  transform: scaleX(0.85);
+  transition: transform 0.3s ease;
+}
+
+.section-title:hover::after {
+  transform: scaleX(1);
+}
+
+#menu .text-muted {
+  color: var(--color-muted) !important;
+}
+
+#menu .card {
+  background-color: var(--color-surface);
+  border: 1px solid #ecd8c3;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#menu .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0.8rem 1.4rem rgba(60, 34, 19, 0.18);
+}
+
+#menu .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+#menu .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+#menu .card-title {
+  min-height: 3rem;
+}
+
+#menu .card-text {
+  min-height: 4.5rem;
+  margin-bottom: 0;
+  color: var(--color-muted);
+}
+
+.reserva-card {
+  border-radius: 14px;
+  background-color: var(--color-surface);
+}
+
+#reservas .form-control {
+  padding: 0.7rem 0.9rem;
+  border-color: #dfc8b0;
+}
+
+#reservas .form-control:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 0.2rem rgba(198, 93, 46, 0.2);
+}
+
+.btn-warning {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fffaf3;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-warning:hover,
+.btn-warning:focus {
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+  color: #fffaf3;
+  transform: translateY(-2px);
+  box-shadow: 0 0.6rem 1rem rgba(60, 34, 19, 0.24);
+}
+
+#mensajeReserva {
+  min-height: 1.8rem;
+}
+
+footer {
+  background-color: var(--color-dark);
+}
+
+.social-icon {
+  font-size: 1.5rem;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-icon:hover {
+  color: var(--color-accent) !important;
+  transform: translateY(-2px);
+}
